@@ -1,0 +1,19 @@
+{
+  "name": "driftcheck",
+  "version": "0.1.0",
+  "description": "Catch stale paths, scripts and environment instructions in AI coding guides.",
+  "license": "MIT",
+  "repository": "github:MrHectorus/drift",
+  "type": "module",
+  "bin": { "driftcheck": "dist/cli.js" },
+  "files": ["dist/"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/cli.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "typescript": "5.9.3"
+  }
+}
